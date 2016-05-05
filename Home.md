@@ -19,4 +19,4 @@ Link: http://pet.alioth.debian.org/
 * Track package status in stable
 * RSS feeds (for different categories/parameters; ready-for-upload and RC buggy being the most interesting ones)
 * IRC/Mail reminders
-
+* Interface changes
